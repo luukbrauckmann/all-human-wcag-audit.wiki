@@ -16,7 +16,7 @@ De `title` attribuut heeft meerdere issues en moet niet gebruikt worden voor inf
 ### Focus
 Er zijn plekken waarbij de rand(en) van de focus uit onder andere elementen weg vallen.
 
-### Plaatjes missen `alt` attribuut
+### Foto's missen `alt` attribuut
 Heel veel plaatjes hebben geen `alt` attribuut.
 
 ## Bediening
