@@ -8,7 +8,6 @@
 ![image](https://user-images.githubusercontent.com/47314813/197477578-6e0c59dc-d61e-4be1-9a09-db32a9e1ddd0.png)
 ![image](https://user-images.githubusercontent.com/47314813/197484537-2a2aa2cb-266d-4ab6-9016-19c4dcd935b8.png)
 ![image](https://user-images.githubusercontent.com/47314813/197484585-6940bec4-235c-4e78-a1a6-c315da683f58.png)
-
 ## Navigatie
 ![image](https://user-images.githubusercontent.com/47314813/197477646-779b63c7-66b8-470a-befc-566d325ab4eb.png)
 ![image](https://user-images.githubusercontent.com/47314813/197484673-e4f7b2ca-3407-4734-b68c-cb8841073c51.png)
