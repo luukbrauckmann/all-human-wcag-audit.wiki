@@ -19,6 +19,14 @@ Er zijn plekken waarbij de rand(en) van de focus uit onder andere elementen weg 
 ### Foto's missen `alt` attribuut
 Heel veel plaatjes hebben geen `alt` attribuut.
 
+### Volgorde
+Alle categorien komen pas na de items
+
+## Screenreader
+
+* Bij reacties wordt alleen het getal opgenoemd. Het zou handiger zijn dat het getal en reacties verteld wordt.
+* Bij andere downloads wordt niks gezegd over wat het element is en is daarom onduidelijk.
+
 ## Bediening
 
 ### Gebruik `button` element voor buttons
