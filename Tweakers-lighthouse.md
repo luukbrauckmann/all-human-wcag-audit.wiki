@@ -13,6 +13,7 @@ De links hebben geen unieke namen. Dit zorgt ervoor dat het onduidelijk is wanne
 ## Navigatie
 ![image](https://user-images.githubusercontent.com/47314813/197477646-779b63c7-66b8-470a-befc-566d325ab4eb.png)
 ![image](https://user-images.githubusercontent.com/47314813/197484673-e4f7b2ca-3407-4734-b68c-cb8841073c51.png)
+De h4 element staat onder de span met de icon. Dit is op te lossen door de icon in de h4 element te plaatsen.
 ## Geslaagde controles
 ![image](https://user-images.githubusercontent.com/47314813/197485218-ffae9469-8baa-4720-b98b-a55d5728b503.png)
 
