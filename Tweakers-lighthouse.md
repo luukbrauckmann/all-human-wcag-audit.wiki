@@ -2,6 +2,8 @@
 ![image](https://user-images.githubusercontent.com/47314813/197477309-5b6e3089-2b6b-436f-af36-f38156501330.png)
 ## Contrast
 ![image](https://user-images.githubusercontent.com/47314813/197477494-7acaeb98-d2c9-4f40-a7a0-9fe98ca09c8d.png)
+![image](https://user-images.githubusercontent.com/47314813/197484001-9e445f24-1a8d-4939-abbf-563e1b521b3e.png)
+
 ## Namen en labels
 ![image](https://user-images.githubusercontent.com/47314813/197477578-6e0c59dc-d61e-4be1-9a09-db32a9e1ddd0.png)
 ## Navigatie
